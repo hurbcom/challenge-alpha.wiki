@@ -4,3 +4,10 @@
 * [GraphQL](#)
     * [Querys](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Query)
     * [Types](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Types)
+* [Requisitos Mínimos](#)
+* Requisitos de cada plataforma
+    * [iOS](#)
+    * [Android]()
+* [Critério de avaliação]()
+* [Entrega do desafio]()
+* [Dúvidas]()
