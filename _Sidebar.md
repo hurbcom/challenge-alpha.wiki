@@ -1,6 +1,6 @@
-* [Introdução](#)
+* [Introdução](https://github.com/hurbcom/challenge-alpha/wiki)
 * [REST](#)
     * [Exemplos](#)
 * [GraphQL](#)
     * [Querys](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Query)
-    * [Types](#)
+    * [Types](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Types)
