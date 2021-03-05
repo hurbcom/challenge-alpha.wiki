@@ -2,5 +2,5 @@
 * [REST](#)
     * [Exemplos](#)
 * [GraphQL](#)
-    * [Querys](#)
+    * [Querys](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Query)
     * [Types](#)
