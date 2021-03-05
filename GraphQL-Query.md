@@ -12,16 +12,12 @@ type Query {
     q: String
     filters: SearchInputFilters
     pagination: SearchInputPagination
-    checkin: Date
-    checkout: Date
   ): Search
 
   searchHotel(
     q: String
     filters: SearchHotelInputFilters
     pagination: SearchInputPagination
-    checkin: Date
-    checkout: Date
   ): SearchHotel
 
   searchPackage(
