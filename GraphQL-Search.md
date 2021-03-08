@@ -5,21 +5,25 @@ Acesso:<br>
 ## Query
 ```graphql
 # Sem filtro
-search(q: "Rio de Janeiro", pagination: { limit: 20, page: 1 })
+query {
+    # Sort: PRICE, SCORE
+    # Sort Order: ASC, DESC
+    search(q: "Rio de Janeiro", pagination: { limit: 20, page: 1, sort: PRICE, sortOrder: ASC })
+}
 
 # Com filtro
-search(q: "Rio de Janeiro", 
-    pagination: { 
-      limit: 20,
-      page: 1 
-    }, 
-    filters: { 
+query {
+    # Sort: PRICE, SCORE
+    # Sort Order: ASC, DESC
+    search(q: "Rio de Janeiro", pagination: { limit: 20, page: 1, sort: PRICE, sortOrder: ASC }, filters: {
+      # Nome do filtro é o mesmo do retorno; cities, productType ... 
       productType: { 
         values: ["product_type_hospedagem"]
         # Operador pode ser; OR, AND, NOT
         operator: OR
       }
     })
+}
 ```
 
 ## Exemplo completo
