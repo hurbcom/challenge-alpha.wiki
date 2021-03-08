@@ -3,6 +3,7 @@
     * [Exemplos](#)
 * [GraphQL](#)
     * [Search](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Search)
+    * [Suggestion](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Suggestion)
     * [Types](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Types)
 * [Requisitos Mínimos](#)
 * Requisitos de cada plataforma
