@@ -2,7 +2,7 @@
 * [REST](#)
     * [Exemplos](#)
 * [GraphQL](#)
-    * [Querys](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Query)
+    * [Search](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Search)
     * [Types](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Types)
 * [Requisitos Mínimos](#)
 * Requisitos de cada plataforma
