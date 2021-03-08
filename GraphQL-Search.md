@@ -18,9 +18,14 @@ query {
     search(q: "Rio de Janeiro", pagination: { limit: 20, page: 1, sort: PRICE, sortOrder: ASC }, filters: {
       # Nome do filtro é o mesmo do retorno; cities, productType ... 
       productType: { 
-        values: ["product_type_hospedagem", "city_rio_de_janeiro"]
+        values: ["product_type_hospedagem", "product_type_hotel"]
         # Operador pode ser; OR, AND, NOT
-        operator: AND
+        operator: OR
+      }
+      cities: { 
+        values: ["city_rio_de_janeiro", "city_paraty"]
+        # Operador pode ser; OR, AND, NOT
+        operator: OR
       }
     })
 }
