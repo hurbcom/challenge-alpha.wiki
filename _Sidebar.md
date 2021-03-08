@@ -5,10 +5,9 @@
     * [Search](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Search)
     * [Suggestion](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Suggestion)
     * [Types](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Types)
-* [Requisitos Mínimos](https://github.com/hurbcom/challenge-alpha/wiki/Requisitos-minimos)
-* Requisitos de cada plataforma
+* [Requisitos gerais](https://github.com/hurbcom/challenge-alpha/wiki/Requisitos)
     * [iOS](#)
-    * [Android]()
+    * [Android](#)
 * [Critério de avaliação]()
 * [Entrega do desafio]()
 * [Dúvidas]()
