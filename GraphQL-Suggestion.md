@@ -1,3 +1,6 @@
+Acesso:<br>
+`POST https://graphql.ghucdn.net/graphql`
+
 ```graphql
 query {
   suggestions(q: "Rio de Janeiro", limit: 20) {
