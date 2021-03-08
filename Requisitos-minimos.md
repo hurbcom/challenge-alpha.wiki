@@ -2,7 +2,7 @@
 -   Faça chamadas assíncronas para a API e emita um log dos dados recebidos.
 -   Ter testes para o código criado.
 
-# GraphQL
+## GraphQL
 - Na tela principal do app fazer uma chamada para o query `search` e exibir um feed
     - O termo da pesquisa deve ser uma cidade - Fica a seu critério usar uma cidade fixa ou usar a localização do usuário, mas deixe o termo utilizado claro na UI.
     - Que tipo de produto é -Hotel, Pacote ou atividade, veja a propriedade `category`.
@@ -11,7 +11,7 @@
     - Exiba informações que você julgue necessárias.
 - Implementar uma pesquisa com suggestion (Opcional)
 
-# REST
+## REST
 
 -   Ler o resultado do JSON e colocar numa lista chamada `Hotels`.
 
