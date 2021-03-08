@@ -10,7 +10,7 @@
     - O termo da pesquisa deve ser uma cidade - Fica a seu critério usar uma cidade fixa ou usar a localização do usuário, mas deixe o termo utilizado claro na UI.
     - Que tipo de produto é -Hotel, Pacote ou atividade, veja a propriedade `category`.
     - Exiba no card informações que você julgue necessárias.
-- Tela de detalhe (Obrigatório)
+- Tela de detalhe
     - Exiba informações que você julgue necessárias.
     - Implemente um botão de compartilhar a oferta
 
