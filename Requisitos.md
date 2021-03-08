@@ -14,8 +14,8 @@
     - Exiba informações que você julgue necessárias.
     - Implemente um botão de compartilhar a oferta
 
-### Diferenciais
-- [Implementar uma pesquisa com suggestion (Opcional)](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Suggestion)
+### Diferenciais (Opcionais)
+- [Implementar uma pesquisa com suggestion](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Suggestion)
 - Favoritar a oferta
 - Ultimo visto
 
