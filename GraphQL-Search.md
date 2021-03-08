@@ -2,7 +2,7 @@
 ## Query
 ```graphql
 # Sem filtro
-search(q: "Rio de Janeiro", pagination: { limit: 20, page: 1 }) {
+search(q: "Rio de Janeiro", pagination: { limit: 20, page: 1 })
 
 # Com filtro
 search(q: "Rio de Janeiro", 
