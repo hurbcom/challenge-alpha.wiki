@@ -9,6 +9,7 @@
     - Exiba no card informações que você julgue necessárias.
 - Tela de detalhe (Obrigatório)
     - Exiba informações que você julgue necessárias.
+    - Implemente um botão de compartilhar a oferta
 - Implementar uma pesquisa com suggestion (Opcional)
 
 ## REST
