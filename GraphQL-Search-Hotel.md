@@ -4,14 +4,6 @@ Acesso:<br>
 
 ## Query
 ```graphql
-# Sem filtro
-query {
-    # Sort: PRICE, SCORE
-    # Sort Order: ASC, DESC
-    search(q: "Rio de Janeiro", pagination: { limit: 20, page: 1, sort: PRICE, sortOrder: ASC })
-}
-
-# Com filtro
 query {
     searchHotel(filters: {
       sku: { 
