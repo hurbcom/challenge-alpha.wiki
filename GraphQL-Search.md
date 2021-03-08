@@ -18,9 +18,9 @@ query {
     search(q: "Rio de Janeiro", pagination: { limit: 20, page: 1, sort: PRICE, sortOrder: ASC }, filters: {
       # Nome do filtro é o mesmo do retorno; cities, productType ... 
       productType: { 
-        values: ["product_type_hospedagem"]
+        values: ["product_type_hospedagem", "city_rio_de_janeiro"]
         # Operador pode ser; OR, AND, NOT
-        operator: OR
+        operator: AND
       }
     })
 }
@@ -29,8 +29,9 @@ query {
 ## Exemplo completo
 
 ```graphql
+# Write your query or mutation here
 query {
-  search(q: "Rio de Janeiro", pagination: { limit: 20, page: 1 }) {
+  search(q: "Rio de Janeiro", pagination: { limit: 20, page: 1, sort: PRICE, sortOrder: DESC }) {
     pagination {
       count
       current
@@ -44,6 +45,17 @@ query {
       }
       cities {
         label
+        filter
+        count
+      }
+      stars {
+        label
+        filter
+        count
+      }
+      prices {
+        min
+        maxExclusive
         filter
         count
       }
@@ -89,6 +101,7 @@ query {
       }
       gallery(limit: 10) {
         # Quality: LOW, MEDIUM, HIGH
+        # Resolution: LOW, LOWER, ORIGINAL
         url(quality: HIGH, resolution: ORIGINAL)
         description
       }
