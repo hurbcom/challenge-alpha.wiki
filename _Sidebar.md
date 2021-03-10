@@ -1,6 +1,6 @@
 * [Introdução](https://github.com/hurbcom/challenge-alpha/wiki)
 * [Requisitos gerais](https://github.com/hurbcom/challenge-alpha/wiki/Requisitos)
-    * [iOS](#)
+    * [iOS](https://github.com/hurbcom/challenge-alpha/wiki/Requisitos-iOS)
     * [Android](#)
 * [GraphQL](#)
     * [Search](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Search)
