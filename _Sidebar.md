@@ -7,7 +7,7 @@
     * [Search hotel](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Search-Hotel)
     * [Search package](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Search-Package)
     * [Suggestion](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Suggestion)
-* [REST](#)
-    * [Exemplos](#)
+<!-- * [REST](#) --> 
+<!-- * [Exemplos] -->
 * [Critério de avaliação](https://github.com/hurbcom/challenge-alpha/wiki/Crit%C3%A9rio-de-avalia%C3%A7%C3%A3o)
 * [Entrega do desafio](https://github.com/hurbcom/challenge-alpha/wiki/Entrega-do-desafio)
