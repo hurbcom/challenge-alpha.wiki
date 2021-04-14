@@ -1,5 +1,6 @@
-Acesso:<br>
-`POST https://graphql.ghucdn.net/graphql`
+# Suggestion
+
+## Query
 
 ```graphql
 query {
