@@ -1,6 +1,4 @@
 # Search Hotel
-Acesso:<br>
-`POST https://graphql.ghucdn.net/graphql`
 
 ## Query
 ```graphql
