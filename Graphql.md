@@ -1,7 +1,7 @@
-# Rota para uso
+# Rota
 POST https://graphql.ghucdn.net/graphql
 
-# Schema para uso
+# Schema
 ```
 {
    "_queryType":"Query",
