@@ -2,7 +2,7 @@
 * [Requisitos gerais](https://github.com/hurbcom/challenge-alpha/wiki/Requisitos)
     * [iOS](https://github.com/hurbcom/challenge-alpha/wiki/Requisitos-iOS)
     * [Android](https://github.com/hurbcom/challenge-alpha/wiki/Requisitos-Android)
-* [GraphQL](#)
+* [GraphQL](https://github.com/hurbcom/challenge-alpha/wiki/Graphql)
     * [Search](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Search)
     * [Search hotel](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Search-Hotel)
     * [Search package](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Search-Package)
