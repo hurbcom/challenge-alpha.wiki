@@ -32,7 +32,6 @@ query {
 ## Exemplo completo
 
 ```graphql
-# Write your query or mutation here
 query {
   search(q: "Rio de Janeiro", pagination: { limit: 20, page: 1, sort: PRICE, sortOrder: DESC }) {
     pagination {
@@ -65,7 +64,6 @@ query {
     }
     meta {
       count
-      query
       countWithAvailability
       countHotel
       countTicket
@@ -115,4 +113,5 @@ query {
     }
   }
 }
+
 ```
