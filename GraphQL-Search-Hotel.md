@@ -5,7 +5,7 @@
 query {
     searchHotel(filters: {
       sku: { 
-        values: ["JNP-JP072571-0-0-0-0-0-0"]
+        values: ["HT-8E0Z-0-0-0-0-0-0-0-0-0"]
         operator: OR
       }
   })
@@ -19,7 +19,7 @@ query {
   searchHotel(filters: {
       # Nome do filtro é o mesmo do retorno; cities, productType ... 
       sku: { 
-        values: ["JNP-JP072571-0-0-0-0-0-0"]
+        values: ["HT-8E0Z-0-0-0-0-0-0-0-0-0"]
         operator: OR
       }
   }) {
