@@ -4,7 +4,7 @@
 - Queremos ver o máximo de sua criatividade!
 
 ## GraphQL
-
+> **ATENÇÃO**: Como o iOS já disponibiliza a implementação do GraphQL, [veja os requisitos de iOS](https://github.com/hurbcom/challenge-alpha/wiki/Requisitos-iOS), quem for fazer nesta plataforma tem que obrigatóriamente usar o GraphQL.
 ### Obrigatórios
 - Na tela principal do app fazer uma chamada para o query [search](https://github.com/hurbcom/challenge-alpha/wiki/GraphQL-Search) e exibir um feed
     - O termo da pesquisa deve ser uma cidade - Fica a seu critério usar uma cidade fixa ou usar a localização do usuário, mas deixe o termo utilizado claro na UI.
